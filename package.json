@@ -18,7 +18,7 @@
     "test:engines": "vitest run --config vitest.engines.config.ts"
   },
   "dependencies": {
-    "mediabunny": "1.65.2",
+    "mediabunny": "1.66.5",
     "zod": "4.6.7"
   },
   "devDependencies": {
