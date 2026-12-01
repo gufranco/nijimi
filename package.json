@@ -29,7 +29,7 @@
     "@types/node": "26.6.11",
     "@vitest/browser-playwright": "5.1.1",
     "@vitest/coverage-v8": "5.1.1",
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "globals": "17.14.0",
     "prettier": "3.10.1",
     "typescript": "6.0.3",
