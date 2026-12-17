@@ -16,6 +16,7 @@ import { required } from '../display/required';
 import { OpaqueVpxDecoder } from './OpaqueVpxDecoder';
 
 const UNDEFINED_LEVEL = 'vp09.00.00.08';
+const LEVEL_1_RECORDING = 'vp09.00.10.08';
 
 const recordedTrack = async (): Promise<InputVideoTrack> => {
   const blob = await recordWebm({
@@ -91,7 +92,7 @@ describe('OpaqueVpxDecoder', () => {
     }
 
     // Assert
-    expect((await track.getDecoderConfig())?.codec).toBe(`${UNDEFINED_LEVEL}.00.01.13.01.01`);
+    expect((await track.getDecoderConfig())?.codec).toBe(`${LEVEL_1_RECORDING}.00.01.13.01.01`);
     expect(sizes.length).toBeGreaterThan(1);
     expect(new Set(sizes)).toEqual(new Set(['16x8']));
   });
