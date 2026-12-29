@@ -19,7 +19,7 @@ const frameSchema = z
     data: z.instanceof(Float32Array)
   })
   .refine((frame) => frame.data.length === frame.width * frame.height * 3, {
-    message: 'frame data does not match its size'
+    error: 'frame data does not match its size'
   });
 
 const settingsSchema = z.object({
